@@ -16,12 +16,14 @@ Black/white liquid stripes. `--calm` flattens warp in a horizontal band (periodi
 
 Approved look (seed 11). 8K for the stage plate; `--size 4096` for 4K:
 
+![Op-art wave, seed 11](textures/opwave_preview_256.png)
+
 ```bash
 python3 tools/floor/textures/opwave.py --size 8192 --seed 11 --warp 2.0 --calm 0.5 --calm-y 0.42 --calm-width 0.6 --out wave.png
 python3 tools/floor/textures/opwave.py --size 4096 --seed 11 --warp 2.0 --calm 0.5 --calm-y 0.42 --calm-width 0.6 --out wave.png
 ```
 
-`--preview` writes a 2×2 tiled `*_preview2x2.png` next to `--out`. Generated PNGs stay off git.
+`--preview` writes a 2×2 tiled `*_preview2x2.png` next to `--out`. Generated PNGs stay off git except `textures/opwave_preview_256.png`.
 
 ```bash
 # from repo root

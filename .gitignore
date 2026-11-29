@@ -55,6 +55,7 @@ agent-tools/
 
 # Generated Floor texture renders
 tools/floor/**/*.png
+!tools/floor/textures/opwave_preview_256.png
 
 # Crate reports stay off-repo (~/local_tools/crate/reports)
 crate/reports/
