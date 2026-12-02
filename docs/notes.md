@@ -66,11 +66,11 @@ First mirror of then-current ixamal `main` (2026-09-15):
 | [grid](https://github.com/alkalurop/grid) | `5aa79a8` |
 | [stage](https://github.com/alkalurop/stage) | `c03ae74` |
 
-**2026-12-02 publish.** **Floor Phase 1 prep:** off-repo ComfyUI setup + manifest in ix; CRATER borrows BABYLON’s phased progress HUD; **STEMIT Tracks** dot-role playlist handshake. Phone status widget caches last good state (v5). **stems:** SMTP completion notify via local `~/local_tools/secrets/box.py`; **STEMIT droplet** product spec (`docs/APP_DEV.md`). **blackhole:** `tone_monitor.swift` + rig RUNBOOK refresh. **stage:** GPL Blender displacement (voronoi, waves) + DDJ tron etch halo. **ix:** Alkalurops DFW Keynote/deck build scripts + Workspace Google MCP rule. Mirrored ixamal `main` → [alkalurop](https://github.com/alkalurop) via `docs/examples/alkalurop-bridge.sh`. Org profile Progress bumped on [alkalurop/.github](https://github.com/alkalurop/.github). Issues/milestones stay on ixamal only.
+**2026-12-02 publish.** Merged **Floor opwave** tile texture + 256px preview ([#25](https://github.com/ixamal/ix/pull/25), [#26](https://github.com/ixamal/ix/pull/26)) ahead of this mirror. **Floor Phase 1 prep:** off-repo ComfyUI setup + manifest in ix; CRATER borrows BABYLON’s phased progress HUD; **STEMIT Tracks** dot-role playlist handshake. Phone status widget caches last good state (v5). **stems:** SMTP completion notify via local `~/local_tools/secrets/box.py`; **STEMIT droplet** product spec (`docs/APP_DEV.md`). **blackhole:** `tone_monitor.swift` + rig RUNBOOK refresh. **stage:** GPL Blender displacement (voronoi, waves) + DDJ tron etch halo. **ix:** Alkalurops DFW Keynote/deck build scripts + Workspace Google MCP rule. Mirrored ixamal `main` → [alkalurop](https://github.com/alkalurop) via `docs/examples/alkalurop-bridge.sh`. Org profile Progress bumped on [alkalurop/.github](https://github.com/alkalurop/.github). Issues/milestones stay on ixamal only.
 
 | alkalurop | 2026-12-02 `main` |
 | --- | --- |
-| [ix](https://github.com/alkalurop/ix) | this note |
+| [ix](https://github.com/alkalurop/ix) | `3979c6f` |
 | [stems](https://github.com/alkalurop/stems) | `32f7b07` |
 | [blackhole](https://github.com/alkalurop/blackhole) | `4cfc96f` |
 | [ix_bangers](https://github.com/alkalurop/ix_bangers) | `da1f2ba` |
