@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# Build DFW deck as native Keynote on david@alkalurops.org Drive (via File Provider).
+# Build booth deck as native Keynote on david@alkalurops.org Drive (via File Provider).
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 DRIVE="/Users/david/Library/CloudStorage/GoogleDrive-david@alkalurops.org/My Drive"
-PPTX="$DRIVE/Alkalurops - Booth Products (DFW).pptx"
-KEY="$DRIVE/Alkalurops - Booth Products (DFW).key"
+PPTX="$DRIVE/Alkalurops - Booth Products.pptx"
+KEY="$DRIVE/Alkalurops - Booth Products.key"
 KEYNOTE_APP="Keynote Creator Studio"
 
 if [[ ! -d "/Applications/${KEYNOTE_APP}.app" ]]; then
@@ -12,7 +12,7 @@ if [[ ! -d "/Applications/${KEYNOTE_APP}.app" ]]; then
   exit 1
 fi
 
-python3 "$ROOT/scripts/build_alkalurops_dfw_deck.py"
+python3 "$ROOT/scripts/build_alkalurops_booth_deck.py"
 
 osascript <<APPLESCRIPT
 set pptx to POSIX file "$PPTX"

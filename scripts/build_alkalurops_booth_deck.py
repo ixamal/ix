@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build Alkalurops DFW booth deck (16:9) with site brand colors; writes PPTX to Workspace Drive."""
+"""Build Alkalurops booth deck (16:9) with site brand colors; writes PPTX to Workspace Drive."""
 from __future__ import annotations
 
 from pathlib import Path
@@ -47,7 +47,7 @@ DIAG_CRATE = _pick("alkalurops-crate-sync-v2")
 BRAND_BG_RGB = (0x09, 0x12, 0x2C)
 FLAT_CACHE = ASSETS / "deck-flat"
 
-OUT = DRIVE_ROOT / "Alkalurops - Booth Products (DFW).pptx"
+OUT = DRIVE_ROOT / "Alkalurops - Booth Products.pptx"
 
 
 def _flatten_on_brand(src: Path) -> Path:
@@ -163,7 +163,7 @@ def slide_hero_title(prs: Presentation) -> None:
         Inches(5.85),
         Inches(8.6),
         Inches(1.2),
-        "Booth products for working DJs — emc² · STEMIT · Crate\nDFW · December 2026",
+        "Booth products for working DJs — emc² · STEMIT · Crate\nDecember 2026",
         16,
         False,
         MUTED,
@@ -298,7 +298,7 @@ Rekordbox (11b): FLX10 PC MASTER → BlackHole 2ch → emc² (not 16ch aggregate
 
     slide_text_only(
         prs,
-        "DFW dinner · questions for a working DJ",
+        "Questions for a working DJ",
         [
             "Where does prep hurt — stems, playlists, or deck sync?",
             "USB wash + audio-follow for weddings — useful or toy?",

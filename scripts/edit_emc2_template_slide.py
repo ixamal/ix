@@ -14,7 +14,9 @@ OUT_ASSETS = Path(
     "/Users/david/.cursor/projects/Users-david-github-ixamal-ix/assets/"
     "alkalurops-emc2-template-v3.jpg"
 )
-OUT_DESKTOP = Path.home() / "Desktop" / "Alkalurops-DFW-deck-images" / "alkalurops-emc2-template-v3.jpg"
+OUT_DESKTOP = (
+    Path.home() / "Desktop" / "Alkalurops-booth-deck-images" / "alkalurops-emc2-template-v3.jpg"
+)
 
 CYAN = (34, 211, 238)  # match diagram accent
 WHITE = (240, 245, 255)
