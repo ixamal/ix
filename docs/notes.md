@@ -70,7 +70,7 @@ First mirror of then-current ixamal `main` (2026-09-15):
 
 | alkalurop | 2026-12-02 `main` |
 | --- | --- |
-| [ix](https://github.com/alkalurop/ix) | `3979c6f` |
+| [ix](https://github.com/alkalurop/ix) | `c6fc15d` |
 | [stems](https://github.com/alkalurop/stems) | `32f7b07` |
 | [blackhole](https://github.com/alkalurop/blackhole) | `4cfc96f` |
 | [ix_bangers](https://github.com/alkalurop/ix_bangers) | `da1f2ba` |
