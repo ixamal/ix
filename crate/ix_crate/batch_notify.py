@@ -1,7 +1,7 @@
 """Completion notify for long shell batches (BABYLON, library hygiene).
 
-Uses the stems factory ``notify_complete`` + local ``box.py`` address — not
-raw Mail AppleScript from bash (log tails break ``json.dumps`` in osascript).
+Uses the stems factory ``notify_complete`` + local ``box.py`` address — SMTP
+from the factory, never Mail.app.
 """
 
 from __future__ import annotations

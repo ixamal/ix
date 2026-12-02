@@ -1,0 +1,34 @@
+---
+description: Google MCP — prefer david@alkalurops.org for Alkalurops; personal Gmail when clearly personal
+alwaysApply: true
+---
+
+# Google Drive / Docs — which account
+
+David keeps **both** Google accounts available in Cursor MCP. **Default to alkalurops** for work under the Alkalurops / ix live-visual / emc² / Floor / product brand umbrella — **every chat**, unless David explicitly asks for personal Gmail. **Personal Gmail** is fine only when the task is clearly personal or he names that account.
+
+Before any **create** on Google Drive/Docs: confirm the MCP session is **david@alkalurops.org** (e.g. open a known Workspace doc such as **Alkalurops - E=mc^2**). If the session is personal Gmail, **do not** create `Alkalurops - …` artifacts; run `mcp_auth` and switch accounts, or stop and tell David to connect Workspace Drive.
+
+## Prefer **david@alkalurops.org**
+
+- Any doc titled **`Alkalurops - …`** or emc² / Floor / wedding-DJ product planning.
+- Brand, business, booth product, MCP adapters, and Workspace-shared strategy docs.
+- Creates and major edits for the above → use **Google Docs** MCP on Workspace (Drive and Docs OAuth can differ; confirm Workspace before Alkalurops writes).
+
+## Personal **daverichardnelson@gmail.com** is OK when
+
+- The user asks for personal Drive/Docs (family, finance spreadsheets, tickets, non-Alkalurops notes).
+- Searching or updating files that only exist on personal Drive.
+- No Alkalurops title or brand on the artifact.
+
+## Hard rules
+
+- **Do not** create new **`Alkalurops - …`** files on personal Gmail. If Drive MCP lands there by mistake: trash or abandon; recreate on **david@alkalurops.org** (one canonical doc, not duplicates left behind).
+- Do not put private Google Doc URLs in ix git.
+- When ambiguous, **ask** or default to **alkalurops**.
+
+## Canonical (Workspace)
+
+**Alkalurops - E=mc^2** → doc id `1qT0UQWdj_IOSDBoQxaIKBwZbG0ES3TcCnXmNBHQtOPM` (agent store / memory only; not in repo URLs).
+
+**Alkalurops - STEMIT Droplet** → doc id `1f5yxygod1ciwsr7FEIk8cf8ifUGLsRs1k0rgbeFH2zY` (Workspace; personal copy trashed).
