@@ -2,7 +2,7 @@
 
 Parking lot for crate, tagging, and hardware ideas. Ordered checklist: `docs/TODO.md`. Agents: read both, then stop unless David asks to act. Off-repo tools and library paths stay off git.
 
-Last update: 2026-10-27 (alkalurop mirror + org profile **Go** + `dj-set-remaster-release`). Prior: 2026-10-15 alkalurop mirror + DJ-facing README intros. Prior: 2026-10-11 sample-bank drop; 2026-09-24 Rock STEMIT. **Rock STEMIT done** (~**23%** of `MUSIC/GENRES` converted). **CRATER** daily crate pass. **16ch Channel D + 11a live.** A/B/C sample into Maschine → S88 → D. **11b parked** (FLX10 native). **13 on hold** (S8 pads). **Next: Floor 10** ([issue #9](https://github.com/ixamal/ix/issues/9)). Hardware leftover: **40**. 2ch rollback: `~/Music/blackhole_2ch/`. Alkalurop bridge: publish this tip (Rock + CRATER). Open queue: [ixamal/ix milestones](https://github.com/ixamal/ix/milestones?state=all) (`docs/tracker.md`). `favorites` / CRATER still recording (TODO 41); reviews **2026-09-16** / **2026-10-09**. Toolkit: README. How/why: `docs/crate.md`.
+Last update: 2026-12-02 (ixamal → alkalurop on-demand publish). Prior: 2026-10-27 alkalurop mirror + org profile **Go** + `dj-set-remaster-release`. Prior: 2026-10-15 alkalurop mirror + DJ-facing README intros. Prior: 2026-10-11 sample-bank drop; 2026-09-24 Rock STEMIT. **Rock STEMIT done** (~**23%** of `MUSIC/GENRES` converted). **CRATER** daily crate pass. **16ch Channel D + 11a live.** A/B/C sample into Maschine → S88 → D. **11b parked** (FLX10 native). **13 on hold** (S8 pads). **Next: Floor 10** ([issue #9](https://github.com/ixamal/ix/issues/9)). Hardware leftover: **40**. 2ch rollback: `~/Music/blackhole_2ch/`. Alkalurop bridge: publish this tip (Rock + CRATER). Open queue: [ixamal/ix milestones](https://github.com/ixamal/ix/milestones?state=all) (`docs/tracker.md`). `favorites` / CRATER still recording (TODO 41); reviews **2026-09-16** / **2026-10-09**. Toolkit: README. How/why: `docs/crate.md`.
 
 ## Alkalurop org bridge (2026-09-15)
 
@@ -65,6 +65,18 @@ First mirror of then-current ixamal `main` (2026-09-15):
 | [music_migration](https://github.com/alkalurop/music_migration) | `b12e981` |
 | [grid](https://github.com/alkalurop/grid) | `5aa79a8` |
 | [stage](https://github.com/alkalurop/stage) | `c03ae74` |
+
+**2026-12-02 publish.** **Floor Phase 1 prep:** off-repo ComfyUI setup + manifest in ix; CRATER borrows BABYLON’s phased progress HUD; **STEMIT Tracks** dot-role playlist handshake. Phone status widget caches last good state (v5). **stems:** SMTP completion notify via local `~/local_tools/secrets/box.py`; **STEMIT droplet** product spec (`docs/APP_DEV.md`). **blackhole:** `tone_monitor.swift` + rig RUNBOOK refresh. **stage:** GPL Blender displacement (voronoi, waves) + DDJ tron etch halo. **ix:** Alkalurops DFW Keynote/deck build scripts + Workspace Google MCP rule. Mirrored ixamal `main` → [alkalurop](https://github.com/alkalurop) via `docs/examples/alkalurop-bridge.sh`. Org profile Progress bumped on [alkalurop/.github](https://github.com/alkalurop/.github). Issues/milestones stay on ixamal only.
+
+| alkalurop | 2026-12-02 `main` |
+| --- | --- |
+| [ix](https://github.com/alkalurop/ix) | this note |
+| [stems](https://github.com/alkalurop/stems) | `32f7b07` |
+| [blackhole](https://github.com/alkalurop/blackhole) | `4cfc96f` |
+| [ix_bangers](https://github.com/alkalurop/ix_bangers) | `da1f2ba` |
+| [music_migration](https://github.com/alkalurop/music_migration) | `b12e981` |
+| [grid](https://github.com/alkalurop/grid) | `5aa79a8` |
+| [stage](https://github.com/alkalurop/stage) | `c2dfe8c` |
 
 ## Crate status
 
